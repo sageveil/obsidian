@@ -5,10 +5,6 @@
 
 <p align="center">A minimalist low-contrast, green-tinted colorscheme 🌱</p>
 
-<p align="center">
-    <img src="https://raw.githubusercontent.com/sageveil/sageveil/refs/heads/main/packages/ports/obsidian/assets/screenshot.png" alt="Sageveil theme in Obsidian" />
-</p>
-
 # @sageveil/obsidian
 
 ## Overview
@@ -39,6 +35,7 @@ Download `manifest.json` and `theme.css` from [sageveil/obsidian releases](https
 
 - `manifest.json` – Obsidian theme metadata
 - `theme.css` – Obsidian theme
+- `screenshot.png` – preview shown in Obsidian's community theme browser
 
 ## Apply sageveil manually
 

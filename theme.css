@@ -1,20 +1,24 @@
 .theme-dark {
+  --accent-h: 71;
+  --accent-s: 16.5%;
+  --accent-l: 45.1%;
+
   --sv-black: #0F120F;
-  --sv-red: #9A6B6B;
-  --sv-green: #90976B;
+  --sv-red: #A07868;
+  --sv-green: #7F8660;
   --sv-yellow: #A09360;
-  --sv-blue: #8A8493;
-  --sv-magenta: #876f7f;
-  --sv-cyan: #7C9173;
+  --sv-blue: #929087;
+  --sv-magenta: #927D8F;
+  --sv-cyan: #9D8B73;
   --sv-white: #A8AFA6;
-  --sv-bright-black: #262F26;
-  --sv-bright-red: #B08585;
-  --sv-bright-green: #959878;
+  --sv-bright-black: #6F7B6F;
+  --sv-bright-red: #B88E7B;
+  --sv-bright-green: #838A6B;
   --sv-bright-yellow: #BCAE76;
-  --sv-bright-blue: #A39DAC;
-  --sv-bright-magenta: #947e8d;
-  --sv-bright-cyan: #94A58A;
-  --sv-bright-white: #c3cdc0;
+  --sv-bright-blue: #ADAAA0;
+  --sv-bright-magenta: #998498;
+  --sv-bright-cyan: #B8A388;
+  --sv-bright-white: #C3CDC0;
   --sv-surface: #181D1A;
   --sv-overlay: #1D231F;
   --sv-highlight: #262E27;
@@ -39,8 +43,8 @@
   --background-primary-alt: var(--sv-surface);
   --background-secondary: var(--sv-surface);
   --background-secondary-alt: var(--sv-surface);
-  --background-modifier-cover: rgba(16, 20, 17, 0.8);
-  --background-modifier-border: var(--sv-bright-black);
+  --background-modifier-cover: color-mix(in srgb, var(--sv-black) 80%, transparent);
+  --background-modifier-border: var(--sv-highlight);
   --background-modifier-border-hover: var(--sv-border);
   --background-modifier-border-focus: var(--sv-green);
   --background-modifier-form-field: var(--sv-black);
@@ -52,33 +56,33 @@
   --text-accent: var(--sv-green);
   --text-accent-hover: var(--sv-bright-green);
   --text-on-accent: var(--sv-black);
-  --text-highlight-bg: rgba(180, 160, 90, 0.15);
-  --text-highlight-bg-active: rgba(180, 160, 90, 0.25);
+  --text-highlight-bg: color-mix(in srgb, var(--sv-yellow) 15%, transparent);
+  --text-highlight-bg-active: color-mix(in srgb, var(--sv-yellow) 25%, transparent);
   --text-selection: var(--sv-highlight);
 
   --h1-color: var(--sv-bright-green);
-  --h2-color: var(--sv-bright-green);
+  --h2-color: var(--sv-yellow);
   --h3-color: var(--sv-green);
-  --h4-color: var(--sv-green);
-  --h5-color: var(--sv-green);
-  --h6-color: var(--sv-green);
+  --h4-color: var(--sv-cyan);
+  --h5-color: var(--sv-white);
+  --h6-color: var(--sv-muted);
 
   --link-color: var(--sv-green);
   --link-color-hover: var(--sv-bright-green);
-  --link-external-color: var(--sv-blue);
-  --link-external-color-hover: var(--sv-bright-green);
+  --link-external-color: var(--sv-magenta);
+  --link-external-color-hover: var(--sv-bright-magenta);
   --link-unresolved-color: var(--sv-muted);
 
   --code-background: var(--sv-surface);
   --code-normal: var(--sv-white);
-  --code-comment: var(--sv-muted);
-  --code-function: var(--sv-bright-green);
-  --code-important: var(--sv-red);
+  --code-comment: var(--sv-dim);
+  --code-function: var(--sv-green);
+  --code-important: var(--sv-bright-magenta);
   --code-keyword: var(--sv-magenta);
   --code-operator: var(--sv-white);
-  --code-property: var(--sv-yellow);
-  --code-punctuation: var(--sv-dim);
-  --code-string: var(--sv-green);
+  --code-property: var(--sv-white);
+  --code-punctuation: var(--sv-muted);
+  --code-string: var(--sv-yellow);
   --code-tag: var(--sv-red);
   --code-value: var(--sv-cyan);
 
